@@ -16,7 +16,7 @@ The recorded voice is Darethehair's own, generated using PocketTTS and shared wi
 
 ## Listening and offline use
 
-In DirectBible v0.3.46 or later, open **Listen → Recorded audio packs** (in the NT, under Offline audio). Use **Find book downloads**, download the desired witness/book ZIP, then **Import book ZIP**. The app verifies the recordings against its own source text before using them. Installing the app alone does not download the complete recording collection.
+In DirectBible v0.3.47 or later, open the desired MT or NT book and choose **Listen → Recorded book audio**. If a compatible book pack is already installed, the button selects it; press **Play**. Otherwise it opens the current book's download/import controls. Download the selected ZIP, import that ZIP in Recorded audio packs, then choose **Recorded book audio** and press **Play**. The button does not initiate speech synthesis or download an archive automatically. The app verifies the recordings against its own source text before using them. Installing the app alone does not download recordings. In v0.3.46, use **Listen → Recorded audio packs → Find book downloads** instead (NT: under Offline audio).
 
 [Catalog (JSON)](catalog.json) lists each published book with its exact archive size, SHA-256, manifest SHA-256, witness and coverage. Archives are stored as GitHub Release assets, not as thousands of audio files in Git history.
 
