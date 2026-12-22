@@ -8,7 +8,7 @@ The [first public release](https://github.com/darethehair/DirectBible-Audio/rele
 
 | Textual witness | Books | Recordings | ZIP bytes |
 | --- | ---: | ---: | ---: |
-| Hebrew MT (Direct English) | 39 | 23,213 | 674,979,370 |
+| Hebrew/Aramaic MT (Direct English) | 39 | 23,213 | 674,979,370 |
 | Greek NT (Direct English) | 27 | 7,939 | 199,533,251 |
 | Total | 66 | 31,152 | 874,512,621 |
 
