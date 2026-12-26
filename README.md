@@ -29,3 +29,8 @@ All 31,152 recordings were checked against the pinned DirectBible v0.3.44 source
 Do not delete or rename this repository or its published release assets without migrating the DirectBible catalog. The older [DGTBible-Audio](https://github.com/darethehair/DGTBible-Audio) repository remains in service for legacy DGTBible users and DirectBible's existing legacy narration options. This new repository does not replace or alter the older recordings.
 
 For source text and project information, see [DirectBible](https://github.com/darethehair/DirectBible).
+
+
+## Recorded English v2 correction overlay (prepared)
+
+The original immutable 66 v1 ZIPs, catalog and streamed audio remain unchanged. Five replacement book ZIPs under `recorded-english-v2` replace exactly eight corrected English verse clips; all other recordings are identical. The new catalog pins the replacement archives, manifests and eight revised text/audio fingerprints. Pages retains v1 bytes and adds only five v2 manifests and eight replacement clips plus the versioned catalog. The new DirectBible reader uses the v2 pin while unchanged recordings retain their original cache URLs. The original public release remains valid for the old text. New manifests identify the reproducible exact Scripture source anchor `8a5aa1b8a51c8d492f7330153b2b7b35c87bed42`; NT source pin is the raw 260-chapter SHA manifest, MT is the exact staged native index SHA. The archive and v2 Pages deployment are not live until the owner authorizes and verifies them. All existing license and no-source-voice-profile conditions remain.

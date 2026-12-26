@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Verify approved immutable archives and stage audio only
-        run: python3 stage-recorded-streams.py --catalog catalog.json --archives "${RUNNER_TEMP}/directbible-audio-packs" --output "${RUNNER_TEMP}/verified-streams" --download
+        run: python3 stage-recorded-v2.py --catalog catalog.json --v2-catalog catalog-v2.json --archives "${RUNNER_TEMP}/directbible-audio-packs" --v2-archives "${RUNNER_TEMP}/directbible-audio-v2-packs" --output "${RUNNER_TEMP}/verified-streams" --download
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
           path: ${{ runner.temp }}/verified-streams
